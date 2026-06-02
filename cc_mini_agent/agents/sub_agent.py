@@ -1,5 +1,5 @@
 """
-Sub-Agent — 子代理运行时 (含工具沙箱 + Agent 类型)
+子agent
 Sub-Agent — 子代理运行时 (含工具沙箱 + Agent 类型)
 
 Fork an independent agent with its own message history and tool pool.
