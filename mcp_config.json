@@ -1,0 +1,25 @@
+{
+  "mcpServers": {
+    "bocha_search": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/home/yuan/cc_mini_agent/bocha-search-mcp",
+        "run",
+        "bocha-search-mcp"
+      ]
+    },
+    "amap_maps": {
+      "command": "bunx",
+      "args": [
+        "@amap/amap-maps-mcp-server"
+      ]
+    },
+    "github-mcp": {
+      "command": "bunx",
+      "args": [
+        "@modelcontextprotocol/server-github"
+      ]
+    }
+  }
+}

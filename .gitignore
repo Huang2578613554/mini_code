@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets — NEVER commit API keys
+.env
+.env.local
+.env.*.local
+
+# Agent runtime data
+.agent/
+.cc_mini_agent/
+CC_MINI_AGENT.local.md
+# Runtime memory data (not the source package cc_mini_agent/memory/)
+/memory/
+
+# Documentation
+docs/
+
+*.log
+*.sqlite
+*.db
+
+小说/
+
